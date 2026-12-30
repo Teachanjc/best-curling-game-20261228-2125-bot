@@ -1,0 +1,20 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #101c26;
+  height: 100%;
+  overflow: hidden;
+}
+#wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+#game {
+  width: min(100vw, 177.78vh);
+  height: min(100vh, 56.25vw);
+  display: block;
+  cursor: crosshair;
+  box-shadow: 0 0 60px rgba(0, 0, 0, 0.6);
+}
